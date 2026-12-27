@@ -15,6 +15,16 @@
 
 <br/>
 
+<p align="center">
+  Engineering student at IIIT Allahabad interested in Full-Stack Web Development, AI, and Problem Solving. Enjoy building practical applications, solving algorithmic problems, and continuously learning new technologies.
+</p>
+
+<div align="center">
+  <img src="./Doves788.gif" width="100%" alt="Workstation Monitors" />
+</div>
+
+<br/>
+
 ---
 
 <h2 align="center">🛠️ Tech Stack</h2>
@@ -32,10 +42,6 @@
 </div>
 
 <br/>
-
-<div align="center">
-  <img src="./Doves788.gif" width="100%" alt="Workstation Monitors" />
-</div>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=90&section=footer" width="100%" alt="Footer Banner" />
