@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=150&section=header&text=Hey,%20I'm%20Devesh%20Mehra%20👋&fontSize=36&fontColor=ffffff&fontAlignY=35&animation=fadeIn" width="100%" alt="Header Banner" />
+  <img src="./Doves788.svg" width="100%" alt="Header Banner" />
 </div>
 
 <p align="center">
@@ -44,5 +44,5 @@
 <br/>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=90&section=footer" width="100%" alt="Footer Banner" />
+  <img src="./Doves.svg" width="100%" alt="Footer Banner" />
 </div>
