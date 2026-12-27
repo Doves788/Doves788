@@ -16,7 +16,7 @@
 <br/>
 
 <p align="center">
-  Engineering student at IIIT Allahabad interested in Full-Stack Web Development, AI, and Problem Solving. Enjoy building practical applications, solving algorithmic problems, and continuously learning new technologies.
+  Engineering student interested in Full-Stack Web Development, AI, and Problem Solving. Enjoy building practical applications, solving algorithmic problems, and continuously learning new technologies.
 </p>
 
 <div align="center">
